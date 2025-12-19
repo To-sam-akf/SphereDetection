@@ -37,12 +37,6 @@
 ### 安装依赖
 
 ```bash
-pip install -r requirements.txt
-```
-
-或手动安装：
-
-```bash
 pip install opencv-python numpy torch torchvision scikit-learn websockets segment-anything
 ```
 
